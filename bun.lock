@@ -17,7 +17,7 @@
     "x": {
       "name": "x",
       "dependencies": {
-        "@xdevplatform/xdk": "0.9.2",
+        "@xdevplatform/xdk": "0.10.0",
       },
       "devDependencies": {
         "@types/bun": "latest",
@@ -32,7 +32,7 @@
 
     "@types/node": ["@types/node@25.3.2", "", { "dependencies": { "undici-types": "~7.18.0" } }, "sha512-RpV6r/ij22zRRdyBPcxDeKAzH43phWVKEjL2iksqo1Vz3CuBUrgmPpPhALKiRfU7OMCmeeO9vECBMsV0hMTG8Q=="],
 
-    "@xdevplatform/xdk": ["@xdevplatform/xdk@0.9.2", "", { "peerDependencies": { "node-fetch": "^3.3.0" }, "optionalPeers": ["node-fetch"] }, "sha512-JW8tlcVWqVQ0MCqqTVjK4kx/xCsstElFhLYFgmpehqjO3mGsq2qesGCW5HdEaftT152edSGzNoLFpYqwdvSvOg=="],
+    "@xdevplatform/xdk": ["@xdevplatform/xdk@0.10.0", "", { "peerDependencies": { "node-fetch": "^3.3.0" }, "optionalPeers": ["node-fetch"] }, "sha512-veXIzEFp1pwfTVBUhkhPHQV9mCqcaJ/LAgnP/gB5/yZWB7zMQJobEwxT7gnC+Cn/8Mzt6M3QzqTrEYJDXM0diA=="],
 
     "bun-types": ["bun-types@1.3.14", "", { "dependencies": { "@types/node": "*" } }, "sha512-4N0ig0fEomHt5R0KCFWjovxow98rIoRwKolrYdCcknNwMekCXRnWEUvgu5soYV8QXtVsrUD8B95MBOZGPvr6KQ=="],
 
